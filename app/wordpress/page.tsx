@@ -63,13 +63,6 @@ export default function WordPressPage() {
             >
               +48 577 750 803
             </a>
-            <a
-              href={t.cvFile}
-              target="_blank"
-              className="px-5 py-2.5 rounded-lg font-medium border border-dark-700 text-dark-200 hover:border-dark-500 transition"
-            >
-              {t.ctaCV}
-            </a>
           </div>
         </section>
 

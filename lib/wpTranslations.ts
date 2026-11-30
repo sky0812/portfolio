@@ -10,8 +10,6 @@ export type WpContent = {
   heroTagline: string
   heroStack: string
   ctaWrite: string
-  ctaCV: string
-  cvFile: string
   emailSubject: string
   servicesHeading: string
   services: string[]
@@ -48,8 +46,6 @@ export const wpTranslations: Record<WpLang, WpContent> = {
     heroTagline: '10 lat w WordPressie, ponad 50 wdrożeń, ostatnie 5 lat na stałe w zespole amerykańskiej agencji. Robię strony, które ładują się szybko, same się aktualizują i dają się edytować bez programisty. Sklep WooCommerce robię tak, żeby Ty go obsługiwał, nie ja.',
     heroStack: 'WordPress · WooCommerce · PageSpeed 90+ · faktura VAT · odpowiedź w 24h',
     ctaWrite: 'Napisz do mnie',
-    ctaCV: 'Pobierz CV (PDF)',
-    cvFile: '/cv/ilia-griniuk-wordpress-cv.pdf',
     emailSubject: 'Strona WordPress - zapytanie z portfolio',
     servicesHeading: 'Co robię',
     services: [
@@ -203,8 +199,6 @@ export const wpTranslations: Record<WpLang, WpContent> = {
     heroTagline: '10 years in WordPress, 50+ sites shipped, last 5 years embedded with a US agency team. I build sites that load fast, update themselves, and let your team edit content without a developer. A WooCommerce store built so you run it, not me.',
     heroStack: 'WordPress · WooCommerce · PageSpeed 90+ · VAT invoice · 24h reply',
     ctaWrite: 'Write to me',
-    ctaCV: 'Download CV (PDF)',
-    cvFile: '/cv/ilia-griniuk-wordpress-cv-en.pdf',
     emailSubject: 'WordPress site - inquiry from portfolio',
     servicesHeading: 'What I do',
     services: [
