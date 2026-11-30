@@ -159,6 +159,9 @@ export default function WordPressPage() {
             <a href="tel:+48577750803" className="px-5 py-2.5 rounded-lg font-medium border border-dark-700 text-dark-200 hover:border-dark-500 transition">
               +48 577 750 803
             </a>
+            <a href="/cv/ilia-griniuk-wordpress-cv.pdf" target="_blank" className="px-5 py-2.5 rounded-lg font-medium border border-dark-700 text-dark-200 hover:border-dark-500 transition">
+              Pobierz CV (PDF)
+            </a>
           </div>
         </section>
 
