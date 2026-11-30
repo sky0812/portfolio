@@ -1,39 +1,58 @@
 'use client'
 
-import { useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { useLang } from '@/lib/useLang'
 import { wpTranslations, WP_LANGS, WpLang } from '@/lib/wpTranslations'
 import LangSwitcher from '@/components/LangSwitcher'
 import ContactSection from '@/components/ContactSection'
 import LinksSection from '@/components/LinksSection'
 import CursorFX from '@/components/CursorFX'
+import ChatWidget from '@/components/ChatWidget'
 
 export default function WordPressPage() {
   const [lang, setLang] = useLang()
   const wpLang: WpLang = (WP_LANGS as string[]).includes(lang) ? (lang as WpLang) : 'pl'
   const t = wpTranslations[wpLang]
+  const [typedRole, setTypedRole] = useState('')
 
   useEffect(() => {
     document.title = t.metaTitle
   }, [t.metaTitle])
 
+  useEffect(() => {
+    setTypedRole('')
+    const role = t.heroRole
+    let i = 0
+    const interval = setInterval(() => {
+      if (i < role.length) {
+        setTypedRole(role.slice(0, i + 1))
+        i++
+      } else {
+        clearInterval(interval)
+      }
+    }, 50)
+    return () => clearInterval(interval)
+  }, [t.heroRole])
+
   return (
     <main className="gradient-bg min-h-screen">
       <CursorFX />
       <div className="mx-auto max-w-2xl px-6 py-12">
-        <nav className="flex items-center justify-between mb-16 text-sm">
-          <span className="text-dark-500">{t.navLocation}</span>
+        <nav className="flex items-center justify-end mb-16">
           <LangSwitcher lang={wpLang} onChange={setLang} allowed={WP_LANGS} />
         </nav>
 
         <section>
           <h1 className="text-4xl font-bold tracking-tight text-white">{t.heroName}</h1>
-          <p className="mt-2 text-xl text-primary-400">{t.heroRole}</p>
+          <p className="mt-2 text-xl text-primary-400">
+            {typedRole}
+            <span className="typewriter-cursor" />
+          </p>
           <p className="mt-4 text-dark-300 leading-relaxed">{t.heroTagline}</p>
           <p className="mt-2 font-mono text-sm text-dark-500">{t.heroStack}</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a
-              href={`mailto:iliagriniuk@gmail.com?subject=${encodeURIComponent(t.emailSubject)}`}
+              href="#contact"
               className="bg-primary-500 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-primary-600 transition"
             >
               {t.ctaWrite}
@@ -147,6 +166,8 @@ export default function WordPressPage() {
           {t.footer}
         </footer>
       </div>
+
+      <ChatWidget lang={wpLang} />
     </main>
   )
 }

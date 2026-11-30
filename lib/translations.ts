@@ -819,6 +819,19 @@ export const translations: Record<Lang, {
   },
 }
 
+export const ctaWriteByLang: Record<Lang, string> = {
+  en: 'Write me',
+  pl: 'Napisz do mnie',
+  uk: 'Напиши мені',
+  ru: 'Напиши мне',
+  fr: 'Écris-moi',
+  de: 'Schreib mir',
+  es: 'Escríbeme',
+  pt: 'Escreve-me',
+  it: 'Scrivimi',
+  nl: 'Schrijf me',
+}
+
 export const langNames: Record<Lang, string> = {
   en: 'EN',
   es: 'ES',

@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from 'react'
 import Image from 'next/image'
 import HCaptcha from '@hcaptcha/react-hcaptcha'
-import { translations, langNames, Lang } from '@/lib/translations'
+import { translations, langNames, ctaWriteByLang, Lang } from '@/lib/translations'
 import { useLang } from '@/lib/useLang'
 import ChatWidget from '@/components/ChatWidget'
 
@@ -203,6 +203,20 @@ export default function Home() {
           <p className="mt-2 font-mono text-sm text-dark-500">
             {t.stack}
           </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a
+              href="#contact"
+              className="bg-primary-500 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-primary-600 transition"
+            >
+              {ctaWriteByLang[lang]}
+            </a>
+            <a
+              href="tel:+48577750803"
+              className="px-5 py-2.5 rounded-lg font-medium border border-dark-700 text-dark-200 hover:border-dark-500 transition"
+            >
+              +48 577 750 803
+            </a>
+          </div>
         </section>
 
         <section className="mt-16">

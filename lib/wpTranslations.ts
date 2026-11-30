@@ -29,7 +29,6 @@ export type WpContent = {
   contactDesc: string
   linksHeading: string
   footer: string
-  navLocation: string
   copiedLabel: string
   formName: string
   formEmail: string
@@ -51,7 +50,7 @@ export const wpTranslations: Record<WpLang, WpContent> = {
     ctaWrite: 'Napisz do mnie',
     ctaCV: 'Pobierz CV (PDF)',
     cvFile: '/cv/ilia-griniuk-wordpress-cv.pdf',
-    emailSubject: 'Strona WordPress',
+    emailSubject: 'Strona WordPress - zapytanie z portfolio',
     servicesHeading: 'Co robię',
     services: [
       'Sklepy WooCommerce, które sam obsługujesz: Przelewy24, BLIK, InPost, własne integracje',
@@ -186,7 +185,6 @@ export const wpTranslations: Record<WpLang, WpContent> = {
     contactDesc: 'Napisz w 2-3 zdaniach, co potrzebujesz. Odpowiadam z wyceną zwykle w ciągu jednego dnia roboczego.',
     linksHeading: 'Linki',
     footer: 'Ilja Griniuk · Wrocław · faktura VAT',
-    navLocation: 'Wrocław · zdalnie',
     copiedLabel: 'skopiowane',
     formName: 'Twoje imię',
     formEmail: 'Twój email',
@@ -206,8 +204,8 @@ export const wpTranslations: Record<WpLang, WpContent> = {
     heroStack: 'WordPress · WooCommerce · PageSpeed 90+ · VAT invoice · 24h reply',
     ctaWrite: 'Write to me',
     ctaCV: 'Download CV (PDF)',
-    cvFile: '/cv/ilia-griniuk-wordpress-cv.pdf',
-    emailSubject: 'WordPress site',
+    cvFile: '/cv/ilia-griniuk-wordpress-cv-en.pdf',
+    emailSubject: 'WordPress site - inquiry from portfolio',
     servicesHeading: 'What I do',
     services: [
       'WooCommerce stores you actually run: payments, shipping, custom integrations',
@@ -342,7 +340,6 @@ export const wpTranslations: Record<WpLang, WpContent> = {
     contactDesc: 'Write 2-3 sentences about what you need. I usually reply with a quote within one business day.',
     linksHeading: 'Links',
     footer: 'Ilia Griniuk · Wrocław · VAT invoice',
-    navLocation: 'Wrocław · remote',
     copiedLabel: 'copied',
     formName: 'Your name',
     formEmail: 'Your email',

@@ -51,7 +51,7 @@ export default function ContactSection({ labels }: { labels: Labels }) {
   }
 
   return (
-    <section className="mt-16">
+    <section id="contact" className="mt-16 scroll-mt-8">
       <h2 className="text-sm font-medium uppercase tracking-wider text-dark-500">{labels.heading}</h2>
       <p className="mt-2 text-dark-400 text-sm">{labels.desc}</p>
 
