@@ -263,7 +263,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="mt-16">
+        <section id="contact" className="mt-16 scroll-mt-8">
           <h2 className="text-sm font-medium uppercase tracking-wider text-dark-500">
             {t.contact}
           </h2>
