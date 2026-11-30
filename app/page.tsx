@@ -4,10 +4,11 @@ import { useState, useRef, useEffect } from 'react'
 import Image from 'next/image'
 import HCaptcha from '@hcaptcha/react-hcaptcha'
 import { translations, langNames, Lang } from '@/lib/translations'
+import { useLang } from '@/lib/useLang'
 import ChatWidget from '@/components/ChatWidget'
 
 export default function Home() {
-  const [lang, setLang] = useState<Lang>('en')
+  const [lang, setLang] = useLang()
   const [captchaToken, setCaptchaToken] = useState('')
   const captchaRef = useRef<HCaptcha>(null)
   const [copied, setCopied] = useState(false)
